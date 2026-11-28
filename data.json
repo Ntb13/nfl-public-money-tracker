@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T10:39:49.178053+00:00",
+  "updated_at": "2026-11-28T18:26:56.963060+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 11 matchups.",
+  "source_note": "Live SBD table parsed successfully: 12 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -40,7 +40,7 @@
       "underdog": "TEN",
       "favorite_spread": -13.5,
       "underdog_spread": 14.5,
-      "money_pct": 85.0,
+      "money_pct": 83.0,
       "bet_pct": 87.0,
       "kickoff_label": "Nov 29, 6:00pm UTC",
       "entered_at": "2026-11-09T09:40:16.693704+00:00",
@@ -57,6 +57,18 @@
       "kickoff_label": "Nov 29, 9:25pm UTC",
       "entered_at": "2026-11-24T16:16:43.986757+00:00",
       "peak_money_pct": 86.0
+    },
+    {
+      "id": "NYG-SF",
+      "favorite": "SF",
+      "underdog": "NYG",
+      "favorite_spread": -6.5,
+      "underdog_spread": 6.5,
+      "money_pct": 92.0,
+      "bet_pct": 85.0,
+      "kickoff_label": "Dec 6, 6:00pm UTC",
+      "entered_at": "2026-11-28T18:26:56.963060+00:00",
+      "peak_money_pct": 92.0
     }
   ],
   "history": [
@@ -351,7 +363,7 @@
       "underdog": "TEN",
       "favorite_spread": -13.5,
       "underdog_spread": 14.5,
-      "money_pct": 85.0,
+      "money_pct": 83.0,
       "bet_pct": 87.0,
       "kickoff_label": "Nov 29, 6:00pm UTC",
       "entered_at": "2026-11-09T09:40:16.693704+00:00",
@@ -539,6 +551,19 @@
       "status": "active",
       "dropped_at": null,
       "drop_reason": null
+    },
+    {
+      "id": "NYG-SF",
+      "favorite": "SF",
+      "underdog": "NYG",
+      "favorite_spread": -6.5,
+      "underdog_spread": 6.5,
+      "money_pct": 92.0,
+      "bet_pct": 85.0,
+      "kickoff_label": "Dec 6, 6:00pm UTC",
+      "entered_at": "2026-11-28T18:26:56.963060+00:00",
+      "peak_money_pct": 92.0,
+      "status": "active"
     }
   ]
 }
