@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T21:02:00.043377+00:00",
+  "updated_at": "2026-11-30T02:37:20.680706+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 16 matchups.",
+  "source_note": "Live SBD table parsed successfully: 9 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -11,37 +11,13 @@
   },
   "games": [
     {
-      "id": "CIN-NO",
-      "favorite": "CIN",
-      "underdog": "NO",
-      "favorite_spread": -8.5,
-      "underdog_spread": 10.0,
-      "money_pct": 82.0,
-      "bet_pct": 85.0,
-      "kickoff_label": "Nov 29, 6:00pm UTC",
-      "entered_at": "2026-11-23T09:49:16.355583+00:00",
-      "peak_money_pct": 92.0
-    },
-    {
-      "id": "NYG-SF",
-      "favorite": "SF",
-      "underdog": "NYG",
-      "favorite_spread": -6.5,
-      "underdog_spread": 6.5,
-      "money_pct": 89.0,
-      "bet_pct": 83.0,
-      "kickoff_label": "Dec 6, 6:00pm UTC",
-      "entered_at": "2026-11-28T18:26:56.963060+00:00",
-      "peak_money_pct": 92.0
-    },
-    {
       "id": "BUF-NE",
       "favorite": "BUF",
       "underdog": "NE",
-      "favorite_spread": -12.5,
-      "underdog_spread": 13.5,
+      "favorite_spread": -10.5,
+      "underdog_spread": 10.5,
       "money_pct": 86.0,
-      "bet_pct": 79.0,
+      "bet_pct": 80.0,
       "kickoff_label": "Dec 6, 9:25pm UTC",
       "entered_at": "2026-09-28T01:09:42.439618+00:00",
       "peak_money_pct": 88.0
@@ -127,10 +103,10 @@
       "id": "BUF-NE",
       "favorite": "BUF",
       "underdog": "NE",
-      "favorite_spread": -12.5,
-      "underdog_spread": 13.5,
+      "favorite_spread": -10.5,
+      "underdog_spread": 10.5,
       "money_pct": 86.0,
-      "bet_pct": 79.0,
+      "bet_pct": 80.0,
       "kickoff_label": "Dec 6, 9:25pm UTC",
       "entered_at": "2026-09-28T01:09:42.439618+00:00",
       "peak_money_pct": 88.0,
@@ -532,16 +508,16 @@
       "id": "NYG-SF",
       "favorite": "SF",
       "underdog": "NYG",
-      "favorite_spread": -6.5,
+      "favorite_spread": -5.5,
       "underdog_spread": 6.5,
       "money_pct": 89.0,
-      "bet_pct": 83.0,
+      "bet_pct": 82.0,
       "kickoff_label": "Dec 6, 6:00pm UTC",
       "entered_at": "2026-11-28T18:26:56.963060+00:00",
       "peak_money_pct": 92.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2026-11-30T02:37:20.680706+00:00",
+      "drop_reason": "Dropped because spread moved to -5.5."
     }
   ]
 }
