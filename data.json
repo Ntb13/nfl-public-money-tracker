@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:35:12.664077+00:00",
+  "updated_at": "2026-12-03T17:37:22.365036+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
@@ -11,40 +11,28 @@
   },
   "games": [
     {
-      "id": "GB-NO",
-      "favorite": "GB",
-      "underdog": "NO",
+      "id": "LAC-TB",
+      "favorite": "TB",
+      "underdog": "LAC",
       "favorite_spread": -6.5,
       "underdog_spread": 6.5,
-      "money_pct": 77.0,
-      "bet_pct": 77.0,
+      "money_pct": 82.0,
+      "bet_pct": 76.0,
       "kickoff_label": "Dec 6, 6:00pm UTC",
       "entered_at": "2026-11-30T12:14:31.772137+00:00",
-      "peak_money_pct": 80.0
+      "peak_money_pct": 90.0
     },
     {
-      "id": "NYG-SF",
-      "favorite": "SF",
-      "underdog": "NYG",
-      "favorite_spread": -6.5,
-      "underdog_spread": 6.5,
-      "money_pct": 78.0,
-      "bet_pct": 73.0,
-      "kickoff_label": "Dec 6, 6:00pm UTC",
-      "entered_at": "2026-11-28T18:26:56.963060+00:00",
-      "peak_money_pct": 92.0
-    },
-    {
-      "id": "BUF-NE",
-      "favorite": "BUF",
-      "underdog": "NE",
-      "favorite_spread": -9.5,
-      "underdog_spread": 9.5,
-      "money_pct": 79.0,
-      "bet_pct": 79.0,
-      "kickoff_label": "Dec 6, 9:25pm UTC",
-      "entered_at": "2026-09-28T01:09:42.439618+00:00",
-      "peak_money_pct": 88.0
+      "id": "DEN-MIA",
+      "favorite": "DEN",
+      "underdog": "MIA",
+      "favorite_spread": -16.5,
+      "underdog_spread": 17.0,
+      "money_pct": 83.0,
+      "bet_pct": 68.0,
+      "kickoff_label": "Dec 6, 9:05pm UTC",
+      "entered_at": "2026-12-03T17:37:22.365036+00:00",
+      "peak_money_pct": 83.0
     }
   ],
   "history": [
@@ -127,16 +115,16 @@
       "id": "BUF-NE",
       "favorite": "BUF",
       "underdog": "NE",
-      "favorite_spread": -9.5,
+      "favorite_spread": -9.0,
       "underdog_spread": 9.5,
-      "money_pct": 79.0,
-      "bet_pct": 79.0,
+      "money_pct": 74.0,
+      "bet_pct": 78.0,
       "kickoff_label": "Dec 6, 9:25pm UTC",
       "entered_at": "2026-09-28T01:09:42.439618+00:00",
       "peak_money_pct": 88.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2026-12-03T17:37:22.365036+00:00",
+      "drop_reason": "Dropped because spread money fell to 74%."
     },
     {
       "id": "MIA-MIN",
@@ -532,31 +520,31 @@
       "id": "NYG-SF",
       "favorite": "SF",
       "underdog": "NYG",
-      "favorite_spread": -6.5,
+      "favorite_spread": -6.0,
       "underdog_spread": 6.5,
-      "money_pct": 78.0,
-      "bet_pct": 73.0,
+      "money_pct": 76.0,
+      "bet_pct": 67.0,
       "kickoff_label": "Dec 6, 6:00pm UTC",
       "entered_at": "2026-11-28T18:26:56.963060+00:00",
       "peak_money_pct": 92.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2026-12-03T17:37:22.365036+00:00",
+      "drop_reason": "Dropped because spread moved to -6 and spread money fell to 76%."
     },
     {
       "id": "GB-NO",
       "favorite": "GB",
       "underdog": "NO",
-      "favorite_spread": -6.5,
+      "favorite_spread": -5.5,
       "underdog_spread": 6.5,
-      "money_pct": 77.0,
-      "bet_pct": 77.0,
+      "money_pct": 85.0,
+      "bet_pct": 81.0,
       "kickoff_label": "Dec 6, 6:00pm UTC",
       "entered_at": "2026-11-30T12:14:31.772137+00:00",
-      "peak_money_pct": 80.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "peak_money_pct": 85.0,
+      "status": "dropped",
+      "dropped_at": "2026-12-03T17:37:22.365036+00:00",
+      "drop_reason": "Dropped because spread moved to -5.5."
     },
     {
       "id": "LAC-TB",
@@ -564,14 +552,14 @@
       "underdog": "LAC",
       "favorite_spread": -6.5,
       "underdog_spread": 6.5,
-      "money_pct": 74.0,
-      "bet_pct": 71.0,
+      "money_pct": 82.0,
+      "bet_pct": 76.0,
       "kickoff_label": "Dec 6, 6:00pm UTC",
       "entered_at": "2026-11-30T12:14:31.772137+00:00",
       "peak_money_pct": 90.0,
-      "status": "dropped",
-      "dropped_at": "2026-12-02T15:35:12.664077+00:00",
-      "drop_reason": "Dropped because spread money fell to 74%."
+      "status": "active",
+      "dropped_at": null,
+      "drop_reason": null
     },
     {
       "id": "CAR-MIN",
@@ -587,6 +575,19 @@
       "status": "dropped",
       "dropped_at": "2026-12-02T15:35:12.664077+00:00",
       "drop_reason": "Dropped because spread money fell to 68%."
+    },
+    {
+      "id": "DEN-MIA",
+      "favorite": "DEN",
+      "underdog": "MIA",
+      "favorite_spread": -16.5,
+      "underdog_spread": 17.0,
+      "money_pct": 83.0,
+      "bet_pct": 68.0,
+      "kickoff_label": "Dec 6, 9:05pm UTC",
+      "entered_at": "2026-12-03T17:37:22.365036+00:00",
+      "peak_money_pct": 83.0,
+      "status": "active"
     }
   ]
 }
