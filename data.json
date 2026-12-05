@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:21:47.263983+00:00",
+  "updated_at": "2026-12-05T17:20:24.869100+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
@@ -29,7 +29,7 @@
       "favorite_spread": -16.5,
       "underdog_spread": 17.5,
       "money_pct": 79.0,
-      "bet_pct": 63.0,
+      "bet_pct": 64.0,
       "kickoff_label": "Dec 6, 9:05pm UTC",
       "entered_at": "2026-12-03T17:37:22.365036+00:00",
       "peak_money_pct": 83.0
@@ -41,7 +41,7 @@
       "favorite_spread": -8.5,
       "underdog_spread": 9.5,
       "money_pct": 82.0,
-      "bet_pct": 70.0,
+      "bet_pct": 71.0,
       "kickoff_label": "Dec 6, 9:25pm UTC",
       "entered_at": "2026-09-28T01:09:42.439618+00:00",
       "peak_money_pct": 88.0
@@ -130,7 +130,7 @@
       "favorite_spread": -8.5,
       "underdog_spread": 9.5,
       "money_pct": 82.0,
-      "bet_pct": 70.0,
+      "bet_pct": 71.0,
       "kickoff_label": "Dec 6, 9:25pm UTC",
       "entered_at": "2026-09-28T01:09:42.439618+00:00",
       "peak_money_pct": 88.0,
@@ -595,7 +595,7 @@
       "favorite_spread": -16.5,
       "underdog_spread": 17.5,
       "money_pct": 79.0,
-      "bet_pct": 63.0,
+      "bet_pct": 64.0,
       "kickoff_label": "Dec 6, 9:05pm UTC",
       "entered_at": "2026-12-03T17:37:22.365036+00:00",
       "peak_money_pct": 83.0,
