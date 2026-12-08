@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07T11:33:56.674044+00:00",
+  "updated_at": "2026-12-08T00:45:05.858343+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 14 matchups.",
+  "source_note": "Live SBD table parsed successfully: 16 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -14,13 +14,25 @@
       "id": "DET-TEN",
       "favorite": "DET",
       "underdog": "TEN",
-      "favorite_spread": -9.5,
-      "underdog_spread": 10.5,
-      "money_pct": 85.0,
-      "bet_pct": 74.0,
+      "favorite_spread": -8.5,
+      "underdog_spread": 9.5,
+      "money_pct": 87.0,
+      "bet_pct": 76.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-06T12:53:26.430692+00:00",
       "peak_money_pct": 92.0
+    },
+    {
+      "id": "JAX-PIT",
+      "favorite": "JAX",
+      "underdog": "PIT",
+      "favorite_spread": -6.5,
+      "underdog_spread": 6.5,
+      "money_pct": 93.0,
+      "bet_pct": 72.0,
+      "kickoff_label": "Dec 15, 1:15am UTC",
+      "entered_at": "2026-12-08T00:45:05.858343+00:00",
+      "peak_money_pct": 93.0
     }
   ],
   "history": [
@@ -598,16 +610,29 @@
       "id": "DET-TEN",
       "favorite": "DET",
       "underdog": "TEN",
-      "favorite_spread": -9.5,
-      "underdog_spread": 10.5,
-      "money_pct": 85.0,
-      "bet_pct": 74.0,
+      "favorite_spread": -8.5,
+      "underdog_spread": 9.5,
+      "money_pct": 87.0,
+      "bet_pct": 76.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-06T12:53:26.430692+00:00",
       "peak_money_pct": 92.0,
       "status": "active",
       "dropped_at": null,
       "drop_reason": null
+    },
+    {
+      "id": "JAX-PIT",
+      "favorite": "JAX",
+      "underdog": "PIT",
+      "favorite_spread": -6.5,
+      "underdog_spread": 6.5,
+      "money_pct": 93.0,
+      "bet_pct": 72.0,
+      "kickoff_label": "Dec 15, 1:15am UTC",
+      "entered_at": "2026-12-08T00:45:05.858343+00:00",
+      "peak_money_pct": 93.0,
+      "status": "active"
     }
   ]
 }
