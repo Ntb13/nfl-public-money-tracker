@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T21:52:23.369130+00:00",
+  "updated_at": "2026-12-10T10:02:27.195155+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 15 matchups.",
+  "source_note": "Live SBD table parsed successfully: 17 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -15,9 +15,9 @@
       "favorite": "CHI",
       "underdog": "MIA",
       "favorite_spread": -15.5,
-      "underdog_spread": 16.5,
+      "underdog_spread": 15.5,
       "money_pct": 84.0,
-      "bet_pct": 88.0,
+      "bet_pct": 89.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-08T22:27:04.060443+00:00",
       "peak_money_pct": 84.0
@@ -28,11 +28,23 @@
       "underdog": "PIT",
       "favorite_spread": -6.5,
       "underdog_spread": 6.5,
-      "money_pct": 82.0,
-      "bet_pct": 58.0,
+      "money_pct": 79.0,
+      "bet_pct": 59.0,
       "kickoff_label": "Dec 15, 1:15am UTC",
       "entered_at": "2026-12-08T00:45:05.858343+00:00",
       "peak_money_pct": 93.0
+    },
+    {
+      "id": "LAC-SF",
+      "favorite": "SF",
+      "underdog": "LAC",
+      "favorite_spread": -13.5,
+      "underdog_spread": 13.5,
+      "money_pct": 92.0,
+      "bet_pct": 85.0,
+      "kickoff_label": "Dec 18, 1:15am UTC",
+      "entered_at": "2026-12-10T10:02:27.195155+00:00",
+      "peak_money_pct": 92.0
     }
   ],
   "history": [
@@ -627,8 +639,8 @@
       "underdog": "PIT",
       "favorite_spread": -6.5,
       "underdog_spread": 6.5,
-      "money_pct": 82.0,
-      "bet_pct": 58.0,
+      "money_pct": 79.0,
+      "bet_pct": 59.0,
       "kickoff_label": "Dec 15, 1:15am UTC",
       "entered_at": "2026-12-08T00:45:05.858343+00:00",
       "peak_money_pct": 93.0,
@@ -641,15 +653,28 @@
       "favorite": "CHI",
       "underdog": "MIA",
       "favorite_spread": -15.5,
-      "underdog_spread": 16.5,
+      "underdog_spread": 15.5,
       "money_pct": 84.0,
-      "bet_pct": 88.0,
+      "bet_pct": 89.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-08T22:27:04.060443+00:00",
       "peak_money_pct": 84.0,
       "status": "active",
       "dropped_at": null,
       "drop_reason": null
+    },
+    {
+      "id": "LAC-SF",
+      "favorite": "SF",
+      "underdog": "LAC",
+      "favorite_spread": -13.5,
+      "underdog_spread": 13.5,
+      "money_pct": 92.0,
+      "bet_pct": 85.0,
+      "kickoff_label": "Dec 18, 1:15am UTC",
+      "entered_at": "2026-12-10T10:02:27.195155+00:00",
+      "peak_money_pct": 92.0,
+      "status": "active"
     }
   ]
 }
