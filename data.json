@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T10:02:27.195155+00:00",
+  "updated_at": "2026-12-11T03:17:20.385859+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 17 matchups.",
+  "source_note": "Live SBD table parsed successfully: 19 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -16,23 +16,11 @@
       "underdog": "MIA",
       "favorite_spread": -15.5,
       "underdog_spread": 15.5,
-      "money_pct": 84.0,
+      "money_pct": 86.0,
       "bet_pct": 89.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-08T22:27:04.060443+00:00",
-      "peak_money_pct": 84.0
-    },
-    {
-      "id": "JAX-PIT",
-      "favorite": "JAX",
-      "underdog": "PIT",
-      "favorite_spread": -6.5,
-      "underdog_spread": 6.5,
-      "money_pct": 79.0,
-      "bet_pct": 59.0,
-      "kickoff_label": "Dec 15, 1:15am UTC",
-      "entered_at": "2026-12-08T00:45:05.858343+00:00",
-      "peak_money_pct": 93.0
+      "peak_money_pct": 86.0
     },
     {
       "id": "LAC-SF",
@@ -40,11 +28,11 @@
       "underdog": "LAC",
       "favorite_spread": -13.5,
       "underdog_spread": 13.5,
-      "money_pct": 92.0,
-      "bet_pct": 85.0,
+      "money_pct": 93.0,
+      "bet_pct": 88.0,
       "kickoff_label": "Dec 18, 1:15am UTC",
       "entered_at": "2026-12-10T10:02:27.195155+00:00",
-      "peak_money_pct": 92.0
+      "peak_money_pct": 93.0
     }
   ],
   "history": [
@@ -637,16 +625,16 @@
       "id": "JAX-PIT",
       "favorite": "JAX",
       "underdog": "PIT",
-      "favorite_spread": -6.5,
+      "favorite_spread": -6.0,
       "underdog_spread": 6.5,
-      "money_pct": 79.0,
-      "bet_pct": 59.0,
+      "money_pct": 74.0,
+      "bet_pct": 58.0,
       "kickoff_label": "Dec 15, 1:15am UTC",
       "entered_at": "2026-12-08T00:45:05.858343+00:00",
       "peak_money_pct": 93.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2026-12-11T03:17:20.385859+00:00",
+      "drop_reason": "Dropped because spread moved to -6 and spread money fell to 74%."
     },
     {
       "id": "CHI-MIA",
@@ -654,11 +642,11 @@
       "underdog": "MIA",
       "favorite_spread": -15.5,
       "underdog_spread": 15.5,
-      "money_pct": 84.0,
+      "money_pct": 86.0,
       "bet_pct": 89.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-08T22:27:04.060443+00:00",
-      "peak_money_pct": 84.0,
+      "peak_money_pct": 86.0,
       "status": "active",
       "dropped_at": null,
       "drop_reason": null
@@ -669,12 +657,14 @@
       "underdog": "LAC",
       "favorite_spread": -13.5,
       "underdog_spread": 13.5,
-      "money_pct": 92.0,
-      "bet_pct": 85.0,
+      "money_pct": 93.0,
+      "bet_pct": 88.0,
       "kickoff_label": "Dec 18, 1:15am UTC",
       "entered_at": "2026-12-10T10:02:27.195155+00:00",
-      "peak_money_pct": 92.0,
-      "status": "active"
+      "peak_money_pct": 93.0,
+      "status": "active",
+      "dropped_at": null,
+      "drop_reason": null
     }
   ]
 }
