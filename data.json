@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T10:17:41.550776+00:00",
+  "updated_at": "2026-12-13T02:02:17.432950+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 19 matchups.",
+  "source_note": "Live SBD table parsed successfully: 21 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -14,10 +14,10 @@
       "id": "CHI-MIA",
       "favorite": "CHI",
       "underdog": "MIA",
-      "favorite_spread": -14.5,
-      "underdog_spread": 15.5,
-      "money_pct": 88.0,
-      "bet_pct": 89.0,
+      "favorite_spread": -15.5,
+      "underdog_spread": 17.0,
+      "money_pct": 86.0,
+      "bet_pct": 88.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-08T22:27:04.060443+00:00",
       "peak_money_pct": 88.0
@@ -28,11 +28,35 @@
       "underdog": "LAC",
       "favorite_spread": -13.5,
       "underdog_spread": 13.5,
-      "money_pct": 93.0,
+      "money_pct": 94.0,
       "bet_pct": 86.0,
       "kickoff_label": "Dec 18, 1:15am UTC",
       "entered_at": "2026-12-10T10:02:27.195155+00:00",
       "peak_money_pct": 95.0
+    },
+    {
+      "id": "PHI-SEA",
+      "favorite": "SEA",
+      "underdog": "PHI",
+      "favorite_spread": -7.0,
+      "underdog_spread": 7.5,
+      "money_pct": 91.0,
+      "bet_pct": 74.0,
+      "kickoff_label": "Dec 19, 10:00pm UTC",
+      "entered_at": "2026-12-13T02:02:17.432950+00:00",
+      "peak_money_pct": 91.0
+    },
+    {
+      "id": "GB-MIA",
+      "favorite": "GB",
+      "underdog": "MIA",
+      "favorite_spread": -14.5,
+      "underdog_spread": 14.5,
+      "money_pct": 83.0,
+      "bet_pct": 79.0,
+      "kickoff_label": "Dec 20, 6:00pm UTC",
+      "entered_at": "2026-12-13T02:02:17.432950+00:00",
+      "peak_money_pct": 83.0
     }
   ],
   "history": [
@@ -640,10 +664,10 @@
       "id": "CHI-MIA",
       "favorite": "CHI",
       "underdog": "MIA",
-      "favorite_spread": -14.5,
-      "underdog_spread": 15.5,
-      "money_pct": 88.0,
-      "bet_pct": 89.0,
+      "favorite_spread": -15.5,
+      "underdog_spread": 17.0,
+      "money_pct": 86.0,
+      "bet_pct": 88.0,
       "kickoff_label": "Dec 13, 6:00pm UTC",
       "entered_at": "2026-12-08T22:27:04.060443+00:00",
       "peak_money_pct": 88.0,
@@ -657,7 +681,7 @@
       "underdog": "LAC",
       "favorite_spread": -13.5,
       "underdog_spread": 13.5,
-      "money_pct": 93.0,
+      "money_pct": 94.0,
       "bet_pct": 86.0,
       "kickoff_label": "Dec 18, 1:15am UTC",
       "entered_at": "2026-12-10T10:02:27.195155+00:00",
@@ -665,6 +689,32 @@
       "status": "active",
       "dropped_at": null,
       "drop_reason": null
+    },
+    {
+      "id": "PHI-SEA",
+      "favorite": "SEA",
+      "underdog": "PHI",
+      "favorite_spread": -7.0,
+      "underdog_spread": 7.5,
+      "money_pct": 91.0,
+      "bet_pct": 74.0,
+      "kickoff_label": "Dec 19, 10:00pm UTC",
+      "entered_at": "2026-12-13T02:02:17.432950+00:00",
+      "peak_money_pct": 91.0,
+      "status": "active"
+    },
+    {
+      "id": "GB-MIA",
+      "favorite": "GB",
+      "underdog": "MIA",
+      "favorite_spread": -14.5,
+      "underdog_spread": 14.5,
+      "money_pct": 83.0,
+      "bet_pct": 79.0,
+      "kickoff_label": "Dec 20, 6:00pm UTC",
+      "entered_at": "2026-12-13T02:02:17.432950+00:00",
+      "peak_money_pct": 83.0,
+      "status": "active"
     }
   ]
 }
