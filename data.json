@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20T20:46:21.105841+00:00",
+  "updated_at": "2026-12-20T23:53:15.046818+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 18 matchups.",
+  "source_note": "Live SBD table parsed successfully: 10 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
