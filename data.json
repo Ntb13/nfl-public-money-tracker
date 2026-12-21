@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T09:50:20.788183+00:00",
+  "updated_at": "2026-12-21T19:31:42.193870+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 12 matchups.",
+  "source_note": "Live SBD table parsed successfully: 16 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -16,10 +16,22 @@
       "underdog": "IND",
       "favorite_spread": -7.0,
       "underdog_spread": 7.5,
-      "money_pct": 85.0,
-      "bet_pct": 77.0,
+      "money_pct": 84.0,
+      "bet_pct": 74.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
+      "peak_money_pct": 85.0
+    },
+    {
+      "id": "MIN-WAS",
+      "favorite": "MIN",
+      "underdog": "WAS",
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.0,
+      "money_pct": 85.0,
+      "bet_pct": 67.0,
+      "kickoff_label": "Dec 27, 1:00am UTC",
+      "entered_at": "2026-12-21T19:31:42.193870+00:00",
       "peak_money_pct": 85.0
     }
   ],
@@ -705,14 +717,27 @@
       "underdog": "IND",
       "favorite_spread": -7.0,
       "underdog_spread": 7.5,
-      "money_pct": 85.0,
-      "bet_pct": 77.0,
+      "money_pct": 84.0,
+      "bet_pct": 74.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 85.0,
       "status": "active",
       "dropped_at": null,
       "drop_reason": null
+    },
+    {
+      "id": "MIN-WAS",
+      "favorite": "MIN",
+      "underdog": "WAS",
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.0,
+      "money_pct": 85.0,
+      "bet_pct": 67.0,
+      "kickoff_label": "Dec 27, 1:00am UTC",
+      "entered_at": "2026-12-21T19:31:42.193870+00:00",
+      "peak_money_pct": 85.0,
+      "status": "active"
     }
   ]
 }
