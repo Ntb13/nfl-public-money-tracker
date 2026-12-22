@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:35:13.809487+00:00",
+  "updated_at": "2026-12-22T21:00:22.829925+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
@@ -10,18 +10,6 @@
     "trigger_field": "SBD Spread $% (money/handle) ONLY; Spread BET% is displayed only as context and never triggers qualification."
   },
   "games": [
-    {
-      "id": "CIN-IND",
-      "favorite": "CIN",
-      "underdog": "IND",
-      "favorite_spread": -7.0,
-      "underdog_spread": 7.5,
-      "money_pct": 84.0,
-      "bet_pct": 74.0,
-      "kickoff_label": "Dec 26, 9:30pm UTC",
-      "entered_at": "2026-12-20T13:12:39.073954+00:00",
-      "peak_money_pct": 86.0
-    },
     {
       "id": "MIN-WAS",
       "favorite": "MIN",
@@ -717,14 +705,14 @@
       "underdog": "IND",
       "favorite_spread": -7.0,
       "underdog_spread": 7.5,
-      "money_pct": 84.0,
-      "bet_pct": 74.0,
+      "money_pct": 75.0,
+      "bet_pct": 72.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 86.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2026-12-22T21:00:22.829925+00:00",
+      "drop_reason": "Dropped because spread money fell to 75%."
     },
     {
       "id": "MIN-WAS",
