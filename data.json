@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T19:31:42.193870+00:00",
+  "updated_at": "2026-12-22T01:48:49.070913+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 16 matchups.",
+  "source_note": "Live SBD table parsed successfully: 17 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -11,13 +11,25 @@
   },
   "games": [
     {
+      "id": "KC-NE",
+      "favorite": "KC",
+      "underdog": "NE",
+      "favorite_spread": -10.5,
+      "underdog_spread": 12.0,
+      "money_pct": 77.0,
+      "bet_pct": 67.0,
+      "kickoff_label": "Dec 22, 1:15am UTC",
+      "entered_at": "2026-12-22T01:48:49.070913+00:00",
+      "peak_money_pct": 77.0
+    },
+    {
       "id": "CIN-IND",
       "favorite": "CIN",
       "underdog": "IND",
       "favorite_spread": -7.0,
       "underdog_spread": 7.5,
-      "money_pct": 84.0,
-      "bet_pct": 74.0,
+      "money_pct": 85.0,
+      "bet_pct": 75.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 85.0
@@ -28,8 +40,8 @@
       "underdog": "WAS",
       "favorite_spread": -6.5,
       "underdog_spread": 7.0,
-      "money_pct": 85.0,
-      "bet_pct": 67.0,
+      "money_pct": 84.0,
+      "bet_pct": 70.0,
       "kickoff_label": "Dec 27, 1:00am UTC",
       "entered_at": "2026-12-21T19:31:42.193870+00:00",
       "peak_money_pct": 85.0
@@ -717,8 +729,8 @@
       "underdog": "IND",
       "favorite_spread": -7.0,
       "underdog_spread": 7.5,
-      "money_pct": 84.0,
-      "bet_pct": 74.0,
+      "money_pct": 85.0,
+      "bet_pct": 75.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 85.0,
@@ -732,11 +744,26 @@
       "underdog": "WAS",
       "favorite_spread": -6.5,
       "underdog_spread": 7.0,
-      "money_pct": 85.0,
-      "bet_pct": 67.0,
+      "money_pct": 84.0,
+      "bet_pct": 70.0,
       "kickoff_label": "Dec 27, 1:00am UTC",
       "entered_at": "2026-12-21T19:31:42.193870+00:00",
       "peak_money_pct": 85.0,
+      "status": "active",
+      "dropped_at": null,
+      "drop_reason": null
+    },
+    {
+      "id": "KC-NE",
+      "favorite": "KC",
+      "underdog": "NE",
+      "favorite_spread": -10.5,
+      "underdog_spread": 12.0,
+      "money_pct": 77.0,
+      "bet_pct": 67.0,
+      "kickoff_label": "Dec 22, 1:15am UTC",
+      "entered_at": "2026-12-22T01:48:49.070913+00:00",
+      "peak_money_pct": 77.0,
       "status": "active"
     }
   ]
