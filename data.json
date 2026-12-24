@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:12:43.801749+00:00",
+  "updated_at": "2026-12-24T19:59:53.435367+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
@@ -16,11 +16,23 @@
       "underdog": "IND",
       "favorite_spread": -7.5,
       "underdog_spread": 7.5,
-      "money_pct": 81.0,
-      "bet_pct": 77.0,
+      "money_pct": 85.0,
+      "bet_pct": 81.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 86.0
+    },
+    {
+      "id": "MIN-WAS",
+      "favorite": "MIN",
+      "underdog": "WAS",
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.5,
+      "money_pct": 78.0,
+      "bet_pct": 73.0,
+      "kickoff_label": "Dec 27, 1:00am UTC",
+      "entered_at": "2026-12-21T19:31:42.193870+00:00",
+      "peak_money_pct": 85.0
     }
   ],
   "history": [
@@ -705,8 +717,8 @@
       "underdog": "IND",
       "favorite_spread": -7.5,
       "underdog_spread": 7.5,
-      "money_pct": 81.0,
-      "bet_pct": 77.0,
+      "money_pct": 85.0,
+      "bet_pct": 81.0,
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 86.0,
@@ -719,15 +731,15 @@
       "favorite": "MIN",
       "underdog": "WAS",
       "favorite_spread": -6.5,
-      "underdog_spread": 7.0,
-      "money_pct": 76.0,
-      "bet_pct": 70.0,
+      "underdog_spread": 7.5,
+      "money_pct": 78.0,
+      "bet_pct": 73.0,
       "kickoff_label": "Dec 27, 1:00am UTC",
       "entered_at": "2026-12-21T19:31:42.193870+00:00",
       "peak_money_pct": 85.0,
-      "status": "dropped",
-      "dropped_at": "2026-12-24T14:12:43.801749+00:00",
-      "drop_reason": "Dropped because spread money fell to 76%."
+      "status": "active",
+      "dropped_at": null,
+      "drop_reason": null
     },
     {
       "id": "KC-NE",
