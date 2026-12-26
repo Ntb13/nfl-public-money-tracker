@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T22:03:21.900695+00:00",
+  "updated_at": "2026-12-26T02:12:35.785255+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 16 matchups.",
+  "source_note": "Live SBD table parsed successfully: 15 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -21,6 +21,18 @@
       "kickoff_label": "Dec 26, 9:30pm UTC",
       "entered_at": "2026-12-20T13:12:39.073954+00:00",
       "peak_money_pct": 88.0
+    },
+    {
+      "id": "BAL-CIN",
+      "favorite": "CIN",
+      "underdog": "BAL",
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.0,
+      "money_pct": 77.0,
+      "bet_pct": 65.0,
+      "kickoff_label": "Jan 1, 1:15am UTC",
+      "entered_at": "2026-12-26T02:12:35.785255+00:00",
+      "peak_money_pct": 77.0
     }
   ],
   "history": [
@@ -739,6 +751,19 @@
       "bet_pct": 67.0,
       "kickoff_label": "Dec 22, 1:15am UTC",
       "entered_at": "2026-12-22T01:48:49.070913+00:00",
+      "peak_money_pct": 77.0,
+      "status": "active"
+    },
+    {
+      "id": "BAL-CIN",
+      "favorite": "CIN",
+      "underdog": "BAL",
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.0,
+      "money_pct": 77.0,
+      "bet_pct": 65.0,
+      "kickoff_label": "Jan 1, 1:15am UTC",
+      "entered_at": "2026-12-26T02:12:35.785255+00:00",
       "peak_money_pct": 77.0,
       "status": "active"
     }
