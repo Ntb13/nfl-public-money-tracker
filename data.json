@@ -1,15 +1,28 @@
 {
-  "updated_at": "2026-12-28T21:30:51.242595+00:00",
+  "updated_at": "2026-12-29T03:54:03.624306+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 17 matchups.",
+  "source_note": "Live SBD table parsed successfully: 15 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
     "trigger_field": "SBD Spread $% (money/handle) ONLY; Spread BET% is displayed only as context and never triggers qualification."
   },
-  "games": [],
+  "games": [
+    {
+      "id": "KC-LAC",
+      "favorite": "KC",
+      "underdog": "LAC",
+      "favorite_spread": -7.0,
+      "underdog_spread": 7.5,
+      "money_pct": 79.0,
+      "bet_pct": 77.0,
+      "kickoff_label": "Jan 3, 1:00am UTC",
+      "entered_at": "2026-12-29T03:54:03.624306+00:00",
+      "peak_money_pct": 79.0
+    }
+  ],
   "history": [
     {
       "id": "KC-MIA",
@@ -743,6 +756,19 @@
       "status": "dropped",
       "dropped_at": "2026-12-27T19:58:47.755289+00:00",
       "drop_reason": "Dropped because spread money fell to 70%."
+    },
+    {
+      "id": "KC-LAC",
+      "favorite": "KC",
+      "underdog": "LAC",
+      "favorite_spread": -7.0,
+      "underdog_spread": 7.5,
+      "money_pct": 79.0,
+      "bet_pct": 77.0,
+      "kickoff_label": "Jan 3, 1:00am UTC",
+      "entered_at": "2026-12-29T03:54:03.624306+00:00",
+      "peak_money_pct": 79.0,
+      "status": "active"
     }
   ]
 }
