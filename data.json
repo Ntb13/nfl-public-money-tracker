@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T03:54:03.624306+00:00",
+  "updated_at": "2026-12-29T11:47:28.790201+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
-  "source_note": "Live SBD table parsed successfully: 15 matchups.",
+  "source_note": "Live SBD table parsed successfully: 16 matchups.",
   "parameters": {
     "favorite_spread_max": -6.5,
     "favorite_money_pct_min": 77.0,
@@ -14,13 +14,25 @@
       "id": "KC-LAC",
       "favorite": "KC",
       "underdog": "LAC",
-      "favorite_spread": -7.0,
-      "underdog_spread": 7.5,
-      "money_pct": 79.0,
-      "bet_pct": 77.0,
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.0,
+      "money_pct": 81.0,
+      "bet_pct": 79.0,
       "kickoff_label": "Jan 3, 1:00am UTC",
       "entered_at": "2026-12-29T03:54:03.624306+00:00",
-      "peak_money_pct": 79.0
+      "peak_money_pct": 81.0
+    },
+    {
+      "id": "BUF-MIA",
+      "favorite": "BUF",
+      "underdog": "MIA",
+      "favorite_spread": -16.5,
+      "underdog_spread": 17.5,
+      "money_pct": 83.0,
+      "bet_pct": 73.0,
+      "kickoff_label": "Jan 3, 6:00pm UTC",
+      "entered_at": "2026-11-11T23:31:47.137953+00:00",
+      "peak_money_pct": 97.0
     }
   ],
   "history": [
@@ -344,15 +356,15 @@
       "favorite": "BUF",
       "underdog": "MIA",
       "favorite_spread": -16.5,
-      "underdog_spread": 16.5,
-      "money_pct": 56.0,
-      "bet_pct": 85.0,
-      "kickoff_label": "Nov 22, 6:00pm UTC",
+      "underdog_spread": 17.5,
+      "money_pct": 83.0,
+      "bet_pct": 73.0,
+      "kickoff_label": "Jan 3, 6:00pm UTC",
       "entered_at": "2026-11-11T23:31:47.137953+00:00",
       "peak_money_pct": 97.0,
-      "status": "dropped",
-      "dropped_at": "2026-11-15T21:26:49.009389+00:00",
-      "drop_reason": "Dropped because spread money fell to 56%."
+      "status": "active",
+      "dropped_at": null,
+      "drop_reason": null
     },
     {
       "id": "CHI-NO",
@@ -761,14 +773,16 @@
       "id": "KC-LAC",
       "favorite": "KC",
       "underdog": "LAC",
-      "favorite_spread": -7.0,
-      "underdog_spread": 7.5,
-      "money_pct": 79.0,
-      "bet_pct": 77.0,
+      "favorite_spread": -6.5,
+      "underdog_spread": 7.0,
+      "money_pct": 81.0,
+      "bet_pct": 79.0,
       "kickoff_label": "Jan 3, 1:00am UTC",
       "entered_at": "2026-12-29T03:54:03.624306+00:00",
-      "peak_money_pct": 79.0,
-      "status": "active"
+      "peak_money_pct": 81.0,
+      "status": "active",
+      "dropped_at": null,
+      "drop_reason": null
     }
   ]
 }
