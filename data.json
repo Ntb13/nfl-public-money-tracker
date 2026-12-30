@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:11:57.333784+00:00",
+  "updated_at": "2026-12-30T15:11:27.385123+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
@@ -14,25 +14,13 @@
       "id": "KC-LAC",
       "favorite": "KC",
       "underdog": "LAC",
-      "favorite_spread": -7.5,
-      "underdog_spread": 8.0,
+      "favorite_spread": -7.0,
+      "underdog_spread": 7.5,
       "money_pct": 83.0,
       "bet_pct": 81.0,
       "kickoff_label": "Jan 3, 1:00am UTC",
       "entered_at": "2026-12-29T03:54:03.624306+00:00",
       "peak_money_pct": 84.0
-    },
-    {
-      "id": "BUF-MIA",
-      "favorite": "BUF",
-      "underdog": "MIA",
-      "favorite_spread": -16.5,
-      "underdog_spread": 17.5,
-      "money_pct": 77.0,
-      "bet_pct": 70.0,
-      "kickoff_label": "Jan 3, 6:00pm UTC",
-      "entered_at": "2026-11-11T23:31:47.137953+00:00",
-      "peak_money_pct": 97.0
     }
   ],
   "history": [
@@ -356,15 +344,15 @@
       "favorite": "BUF",
       "underdog": "MIA",
       "favorite_spread": -16.5,
-      "underdog_spread": 17.5,
-      "money_pct": 77.0,
-      "bet_pct": 70.0,
+      "underdog_spread": 17.0,
+      "money_pct": 75.0,
+      "bet_pct": 69.0,
       "kickoff_label": "Jan 3, 6:00pm UTC",
       "entered_at": "2026-11-11T23:31:47.137953+00:00",
       "peak_money_pct": 97.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2026-12-30T15:11:27.385123+00:00",
+      "drop_reason": "Dropped because spread money fell to 75%."
     },
     {
       "id": "CHI-NO",
@@ -773,8 +761,8 @@
       "id": "KC-LAC",
       "favorite": "KC",
       "underdog": "LAC",
-      "favorite_spread": -7.5,
-      "underdog_spread": 8.0,
+      "favorite_spread": -7.0,
+      "underdog_spread": 7.5,
       "money_pct": 83.0,
       "bet_pct": 81.0,
       "kickoff_label": "Jan 3, 1:00am UTC",
