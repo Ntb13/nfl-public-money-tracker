@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:15:57.503771+00:00",
+  "updated_at": "2027-01-01T02:45:05.004886+00:00",
   "source": "SportsBettingDime",
   "source_url": "https://www.sportsbettingdime.com/nfl/public-betting-trends/",
   "source_available": true,
@@ -11,16 +11,16 @@
   },
   "games": [
     {
-      "id": "BUF-MIA",
-      "favorite": "BUF",
-      "underdog": "MIA",
-      "favorite_spread": -15.5,
-      "underdog_spread": 16.5,
-      "money_pct": 77.0,
+      "id": "CLE-IND",
+      "favorite": "CLE",
+      "underdog": "IND",
+      "favorite_spread": -6.5,
+      "underdog_spread": 6.5,
+      "money_pct": 79.0,
       "bet_pct": 73.0,
       "kickoff_label": "Jan 3, 6:00pm UTC",
-      "entered_at": "2026-11-11T23:31:47.137953+00:00",
-      "peak_money_pct": 97.0
+      "entered_at": "2027-01-01T02:45:05.004886+00:00",
+      "peak_money_pct": 79.0
     }
   ],
   "history": [
@@ -345,14 +345,14 @@
       "underdog": "MIA",
       "favorite_spread": -15.5,
       "underdog_spread": 16.5,
-      "money_pct": 77.0,
+      "money_pct": 76.0,
       "bet_pct": 73.0,
       "kickoff_label": "Jan 3, 6:00pm UTC",
       "entered_at": "2026-11-11T23:31:47.137953+00:00",
       "peak_money_pct": 97.0,
-      "status": "active",
-      "dropped_at": null,
-      "drop_reason": null
+      "status": "dropped",
+      "dropped_at": "2027-01-01T02:45:05.004886+00:00",
+      "drop_reason": "Dropped because spread money fell to 76%."
     },
     {
       "id": "CHI-NO",
@@ -771,6 +771,19 @@
       "status": "dropped",
       "dropped_at": "2026-12-31T16:43:23.608575+00:00",
       "drop_reason": "Dropped because spread money fell to 74%."
+    },
+    {
+      "id": "CLE-IND",
+      "favorite": "CLE",
+      "underdog": "IND",
+      "favorite_spread": -6.5,
+      "underdog_spread": 6.5,
+      "money_pct": 79.0,
+      "bet_pct": 73.0,
+      "kickoff_label": "Jan 3, 6:00pm UTC",
+      "entered_at": "2027-01-01T02:45:05.004886+00:00",
+      "peak_money_pct": 79.0,
+      "status": "active"
     }
   ]
 }
